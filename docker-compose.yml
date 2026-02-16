@@ -1,0 +1,6 @@
+services:
+  trello-monitor:
+    build: .
+    env_file:
+      - .env
+    container_name: trello-monitor
